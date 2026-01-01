@@ -1,0 +1,12 @@
+#!/bin/bash
+
+Source="/home/mahmoud-u/Pictures"
+Destination="/home/mahmoud-u/Documents"
+Date=$(date +%y%m%d)
+filename="backup_$Date.tar.gz"
+
+tar -czf "$Destination/$filename" "$Source"
+
+echo "Backup Done sir: $Destination/$filename"
+
+#END
